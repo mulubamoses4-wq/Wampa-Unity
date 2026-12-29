@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Wampa Unity</string>
+    <string name="tagline">Save Together. Celebrate Together.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_status">Status</string>
+    <string name="nav_communities">Communities</string>
+    <string name="nav_calls">Calls</string>
+    <string name="cd_brand_logo">Wampa Unity Logo</string>
+    <string name="cd_digital_id">Open Member Digital ID Card</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_attach_image">Attach image</string>
+    <string name="cd_export_csv">Export CSV ledger</string>
+    <string name="cd_print_statement">Print accounting statement</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Wampa Unity",
+  "description": "Community cooperative savings, birthday contribution circles, chat, marketplace, and Unity Rooms video calls with local embedded storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
